@@ -2,16 +2,19 @@ import type {
   ActiveWorkout,
   AppDocument,
   Session,
+  SessionExercise,
   SoundId,
   Unit,
   WorkoutItem,
+  WodResult,
 } from "./types";
-import { DEFAULT_DOC, SOUND_OPTIONS } from "./types";
+import { DEFAULT_DOC, REST_OPTIONS, SOUND_OPTIONS } from "./types";
 import { clamp } from "./utils";
 
 export const STORAGE_KEY = "daily-workout-planner-v2";
 
 const SOUND_IDS = new Set(SOUND_OPTIONS.map((s) => s.id));
+const REST_SET = new Set<number>(REST_OPTIONS);
 
 export type StorageStatus = "ok" | "unavailable" | "corrupt";
 
@@ -21,6 +24,10 @@ function isUnit(v: unknown): v is Unit {
 
 function isSound(v: unknown): v is SoundId {
   return typeof v === "string" && SOUND_IDS.has(v as SoundId);
+}
+
+function numOrNull(v: unknown): number | null {
+  return typeof v === "number" && Number.isFinite(v) ? v : null;
 }
 
 function isWorkoutItem(v: unknown): v is WorkoutItem {
@@ -38,13 +45,32 @@ function isWorkoutItem(v: unknown): v is WorkoutItem {
 function isActive(v: unknown): v is ActiveWorkout {
   if (!v || typeof v !== "object") return false;
   const o = v as Record<string, unknown>;
+  if (
+    typeof o.id !== "string" ||
+    typeof o.date !== "string" ||
+    typeof o.bodyPart !== "string" ||
+    !Array.isArray(o.items) ||
+    !o.items.every(isWorkoutItem)
+  ) {
+    return false;
+  }
+  return true;
+}
+
+function isSessionExercise(v: unknown): v is SessionExercise {
+  if (!v || typeof v !== "object") return false;
+  const e = v as Record<string, unknown>;
   return (
-    typeof o.id === "string" &&
-    typeof o.date === "string" &&
-    typeof o.bodyPart === "string" &&
-    Array.isArray(o.items) &&
-    o.items.every(isWorkoutItem)
+    typeof e.name === "string" &&
+    typeof e.sets === "number" &&
+    typeof e.setsDone === "number"
   );
+}
+
+function isWodResult(v: unknown): v is WodResult {
+  if (!v || typeof v !== "object") return false;
+  const o = v as Record<string, unknown>;
+  return typeof o.score === "string";
 }
 
 function isSession(v: unknown): v is Session {
@@ -53,16 +79,65 @@ function isSession(v: unknown): v is Session {
   if (typeof o.id !== "string") return false;
   if (typeof o.date !== "string") return false;
   if (typeof o.bodyPart !== "string") return false;
-  if (!Array.isArray(o.exercises)) return false;
-  return o.exercises.every((ex) => {
-    if (!ex || typeof ex !== "object") return false;
-    const e = ex as Record<string, unknown>;
-    return (
-      typeof e.name === "string" &&
-      typeof e.sets === "number" &&
-      typeof e.setsDone === "number"
-    );
-  });
+  if (!Array.isArray(o.exercises) || !o.exercises.every(isSessionExercise)) {
+    return false;
+  }
+  return true;
+}
+
+function stringArray(v: unknown): string[] {
+  if (!Array.isArray(v)) return [];
+  return v.filter((x): x is string => typeof x === "string");
+}
+
+function dismissedMap(v: unknown): Record<string, string> {
+  if (!v || typeof v !== "object") return {};
+  const out: Record<string, string> = {};
+  for (const [k, val] of Object.entries(v as Record<string, unknown>)) {
+    if (typeof val === "string") out[k] = val;
+  }
+  return out;
+}
+
+function normalizeSettings(
+  raw: Record<string, unknown>,
+  active: ActiveWorkout | null,
+  sessions: Session[],
+): AppDocument {
+  const restSecRaw =
+    typeof raw.restSec === "number" ? Math.round(raw.restSec) : 60;
+  const restSec = REST_SET.has(restSecRaw)
+    ? restSecRaw
+    : clamp(restSecRaw, 10, 600);
+
+  return {
+    version: 2,
+    active,
+    sessions,
+    unit: isUnit(raw.unit) ? raw.unit : "lb",
+    timerSec:
+      typeof raw.timerSec === "number"
+        ? clamp(Math.round(raw.timerSec), 5, 3600)
+        : 60,
+    sound: isSound(raw.sound) ? raw.sound : "alarm",
+    rest: typeof raw.rest === "boolean" ? raw.rest : true,
+    restSec,
+    theme: typeof raw.theme === "string" ? raw.theme : "mint",
+    excluded: stringArray(raw.excluded),
+    weeklyGoal:
+      typeof raw.weeklyGoal === "number"
+        ? clamp(Math.round(raw.weeklyGoal), 1, 7)
+        : 4,
+    coachOff: stringArray(raw.coachOff),
+    coachDismissed: dismissedMap(raw.coachDismissed),
+    deloadUntil:
+      typeof raw.deloadUntil === "string" || raw.deloadUntil === null
+        ? (raw.deloadUntil as string | null)
+        : null,
+    bodyweight: stringArray(raw.bodyweight),
+    gym: stringArray(raw.gym),
+    gymOnly: typeof raw.gymOnly === "boolean" ? raw.gymOnly : true,
+  };
 }
 
 /** Migrate v1 (setsDone count) → v2 (per-set arrays). */
@@ -95,10 +170,9 @@ function migrateV1(raw: Record<string, unknown>): AppDocument | null {
         let weights: (number | null)[] = Array(sets).fill(null);
         if (Array.isArray(it.weights)) {
           const rawWeights = it.weights as unknown[];
-          weights = Array.from({ length: sets }, (_, i) => {
-            const w = rawWeights[i];
-            return typeof w === "number" ? w : null;
-          });
+          weights = Array.from({ length: sets }, (_, i) =>
+            numOrNull(rawWeights[i]),
+          );
         }
         items.push({
           name: it.name,
@@ -114,21 +188,13 @@ function migrateV1(raw: Record<string, unknown>): AppDocument | null {
         date: a.date,
         bodyPart: a.bodyPart,
         items,
+        startedAt:
+          typeof a.startedAt === "number" ? a.startedAt : Date.now(),
       };
     }
   }
 
-  return {
-    version: 2,
-    active,
-    sessions,
-    unit: isUnit(raw.unit) ? raw.unit : "lb",
-    timerSec:
-      typeof raw.timerSec === "number"
-        ? clamp(Math.round(raw.timerSec), 5, 3600)
-        : 60,
-    sound: isSound(raw.sound) ? raw.sound : "alarm",
-  };
+  return normalizeSettings(raw, active, sessions);
 }
 
 export function validateDocument(raw: unknown): AppDocument | null {
@@ -143,17 +209,27 @@ export function validateDocument(raw: unknown): AppDocument | null {
   if (!(o.active === null || isActive(o.active))) return null;
   if (!Array.isArray(o.sessions) || !o.sessions.every(isSession)) return null;
 
-  return {
-    version: 2,
-    active: o.active,
-    sessions: o.sessions,
-    unit: isUnit(o.unit) ? o.unit : "lb",
-    timerSec:
-      typeof o.timerSec === "number"
-        ? clamp(Math.round(o.timerSec), 5, 3600)
-        : 60,
-    sound: isSound(o.sound) ? o.sound : "alarm",
-  };
+  // Soft-normalize active items (reps/minutes optional)
+  let active = o.active as ActiveWorkout | null;
+  if (active) {
+    active = {
+      ...active,
+      startedAt: active.startedAt ?? Date.now(),
+      items: active.items.map((it) => ({
+        ...it,
+        reps: it.reps?.length === it.sets ? it.reps : undefined,
+        minutes: it.minutes?.length === it.sets ? it.minutes : undefined,
+      })),
+    };
+  }
+
+  const sessions = (o.sessions as Session[]).map((s) => ({
+    ...s,
+    bodyPart: s.bodyPart === "Rest" ? "Recovery" : s.bodyPart,
+    wod: s.wod && isWodResult(s.wod) ? s.wod : s.wod,
+  }));
+
+  return normalizeSettings(o, active, sessions);
 }
 
 export function readDocument(): {
@@ -221,4 +297,10 @@ export function writeDocument(doc: AppDocument): StorageStatus {
   } catch {
     return "unavailable";
   }
+}
+
+/** Settings payload for SharePoint (everything except sessions/version). */
+export function settingsPayload(doc: AppDocument): Record<string, unknown> {
+  const { sessions: _s, version: _v, ...rest } = doc;
+  return rest;
 }

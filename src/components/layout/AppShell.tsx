@@ -1,4 +1,4 @@
-import { Dumbbell, Timer, ChartColumn } from "lucide-react";
+import { Dumbbell, Timer, ChartColumn, Settings } from "lucide-react";
 import type { ReactNode } from "react";
 import type { TabId } from "../../lib/types";
 import { cn } from "../../lib/utils";
@@ -10,6 +10,9 @@ type Props = {
   bottomAction?: ReactNode;
   timerBar?: ReactNode;
   storageWarning?: boolean;
+  banners?: ReactNode;
+  onSettings: () => void;
+  syncLabel?: string;
 };
 
 const tabs: { id: TabId; label: string; icon: typeof Dumbbell }[] = [
@@ -25,6 +28,9 @@ export function AppShell({
   bottomAction,
   timerBar,
   storageWarning,
+  banners,
+  onSettings,
+  syncLabel = "Data stored on this device",
 }: Props) {
   return (
     <div className="flex min-h-dvh flex-col bg-background text-foreground">
@@ -40,14 +46,22 @@ export function AppShell({
           <div className="flex h-10 w-10 items-center justify-center rounded-[var(--radius)] bg-primary text-primary-foreground">
             <Dumbbell className="h-5 w-5" aria-hidden />
           </div>
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p className="truncate font-display text-lg font-bold leading-tight tracking-tight">
               Daily Workout Planner
             </p>
             <p className="truncate text-xs text-muted-foreground">
-              Data stored on this device
+              {syncLabel}
             </p>
           </div>
+          <button
+            type="button"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-[var(--radius)] hover:bg-muted"
+            aria-label="Settings"
+            onClick={onSettings}
+          >
+            <Settings className="h-5 w-5" />
+          </button>
         </div>
         {storageWarning && (
           <div
@@ -57,6 +71,7 @@ export function AppShell({
             Storage is unavailable or unreadable. Changes may not be saved.
           </div>
         )}
+        {banners}
       </header>
 
       <main

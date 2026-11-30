@@ -18,8 +18,17 @@ const HEADERS = [
   "Set",
   "Weight",
   "Unit",
+  "Reps",
   "Done",
+  "Minutes",
+  "Score",
 ] as const;
+
+function escapeCsvCell(value: string): string {
+  if (/^[=+\-@]/.test(value)) return `'${value}`;
+  if (/[",\n]/.test(value)) return `"${value.replace(/"/g, '""')}"`;
+  return value;
+}
 
 function excelSerialFromDateKey(dateKey: string): number {
   // Interpret yyyy-MM-dd as UTC midnight to avoid timezone shift
@@ -90,12 +99,36 @@ export async function exportSessionsWithUnit(
 
   const oldestFirst = [...sessions].reverse();
   for (const session of oldestFirst) {
+    if (session.wod && session.exercises.length === 0) {
+      rows.push([
+        session.id,
+        excelSerialFromDateKey(session.date),
+        session.bodyPart,
+        session.wod.score,
+        1,
+        null,
+        null,
+        null,
+        "Yes",
+        null,
+        session.wod.score,
+      ]);
+      continue;
+    }
     for (const ex of session.exercises) {
       for (let set = 1; set <= ex.sets; set++) {
         const done = set <= ex.setsDone;
         const w =
           ex.weights && typeof ex.weights[set - 1] === "number"
             ? (ex.weights[set - 1] as number)
+            : null;
+        const reps =
+          ex.reps && typeof ex.reps[set - 1] === "number"
+            ? (ex.reps[set - 1] as number)
+            : null;
+        const minutes =
+          ex.minutes && typeof ex.minutes[set - 1] === "number"
+            ? (ex.minutes[set - 1] as number)
             : null;
         rows.push([
           session.id,
@@ -105,14 +138,17 @@ export async function exportSessionsWithUnit(
           set,
           w,
           w != null ? unit : null,
+          reps,
           done ? "Yes" : "No",
+          minutes,
+          session.wod?.score ?? null,
         ]);
       }
     }
   }
 
   const ws = XLSX.utils.aoa_to_sheet(rows);
-  ws["!merges"] = [{ s: { r: 0, c: 0 }, e: { r: 0, c: 7 } }];
+  ws["!merges"] = [{ s: { r: 0, c: 0 }, e: { r: 0, c: 10 } }];
   const range = XLSX.utils.decode_range(ws["!ref"] ?? "A1");
   for (let r = 2; r <= range.e.r; r++) {
     const cell = ws[XLSX.utils.encode_cell({ r, c: 1 })];
@@ -321,4 +357,70 @@ export async function importWorkbook(
   }
 
   return { added, skippedExisting, skippedRows };
+}
+
+export async function exportSessionsCsv(
+  sessions: Session[],
+  unit: Unit,
+): Promise<Blob> {
+  const lines: string[] = [];
+  lines.push(HEADERS.map((h) => escapeCsvCell(h)).join(","));
+  const oldestFirst = [...sessions].reverse();
+  for (const session of oldestFirst) {
+    if (session.wod && session.exercises.length === 0) {
+      lines.push(
+        [
+          session.id,
+          session.date,
+          session.bodyPart,
+          session.wod.score,
+          "1",
+          "",
+          "",
+          "",
+          "Yes",
+          "",
+          session.wod.score,
+        ]
+          .map((c) => escapeCsvCell(String(c)))
+          .join(","),
+      );
+      continue;
+    }
+    for (const ex of session.exercises) {
+      for (let set = 1; set <= ex.sets; set++) {
+        const done = set <= ex.setsDone;
+        const w =
+          ex.weights && typeof ex.weights[set - 1] === "number"
+            ? String(ex.weights[set - 1])
+            : "";
+        const reps =
+          ex.reps && typeof ex.reps[set - 1] === "number"
+            ? String(ex.reps[set - 1])
+            : "";
+        const minutes =
+          ex.minutes && typeof ex.minutes[set - 1] === "number"
+            ? String(ex.minutes[set - 1])
+            : "";
+        lines.push(
+          [
+            session.id,
+            session.date,
+            session.bodyPart,
+            ex.name,
+            String(set),
+            w,
+            w ? unit : "",
+            reps,
+            done ? "Yes" : "No",
+            minutes,
+            session.wod?.score ?? "",
+          ]
+            .map((c) => escapeCsvCell(c))
+            .join(","),
+        );
+      }
+    }
+  }
+  return new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8" });
 }
