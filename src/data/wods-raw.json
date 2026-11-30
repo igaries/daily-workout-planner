@@ -1,0 +1,2724 @@
+[
+  {
+    "name": "Annie",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "50-40-30-20-10 reps of",
+    "moves": [
+      "Double-unders",
+      "Sit-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Single-unders (2:1); anchored sit-ups"
+  },
+  {
+    "name": "Angie",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 30,
+    "scheme": "For time",
+    "moves": [
+      "100 pull-ups",
+      "100 push-ups",
+      "100 sit-ups",
+      "100 air squats"
+    ],
+    "bodyweight": true,
+    "scale": "Band/jumping pull-ups; knee push-ups; partition as needed"
+  },
+  {
+    "name": "Barbara",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "20 pull-ups",
+      "30 push-ups",
+      "40 sit-ups",
+      "50 air squats",
+      "Rest 3 minutes between rounds"
+    ],
+    "bodyweight": true,
+    "scale": "Band/jumping pull-ups; knee push-ups; keep rest strict"
+  },
+  {
+    "name": "Chelsea",
+    "group": "Girl",
+    "format": "EMOM",
+    "minutes": 30,
+    "scheme": "EMOM 30 min",
+    "moves": [
+      "5 pull-ups",
+      "10 push-ups",
+      "15 air squats"
+    ],
+    "bodyweight": true,
+    "scale": "Reduce reps to finish within the minute; band pull-ups"
+  },
+  {
+    "name": "Cindy",
+    "group": "Girl",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "5 pull-ups",
+      "10 push-ups",
+      "15 air squats"
+    ],
+    "bodyweight": true,
+    "scale": "Band/jumping pull-ups; knee push-ups"
+  },
+  {
+    "name": "Diane",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "21-15-9 reps of",
+    "moves": [
+      "Deadlifts (225/155 lb)",
+      "Handstand push-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale deadlift; pike or box HSPU"
+  },
+  {
+    "name": "Elizabeth",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "21-15-9 reps of",
+    "moves": [
+      "Squat cleans (135/95 lb)",
+      "Ring dips"
+    ],
+    "bodyweight": false,
+    "scale": "Scale clean; bar or bench dips"
+  },
+  {
+    "name": "Fran",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 10,
+    "scheme": "21-15-9 reps of",
+    "moves": [
+      "Thrusters (95/65 lb)",
+      "Pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale thruster; band/jumping pull-ups"
+  },
+  {
+    "name": "Grace",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 10,
+    "scheme": "For time",
+    "moves": [
+      "30 clean and jerks (135/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale load; break into small sets"
+  },
+  {
+    "name": "Helen",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Run 400 meters",
+      "21 kettlebell swings (53/35 lb)",
+      "12 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale KB; band pull-ups; shorten run"
+  },
+  {
+    "name": "Isabel",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 10,
+    "scheme": "For time",
+    "moves": [
+      "30 snatches (135/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale snatch load; power or hang snatch"
+  },
+  {
+    "name": "Jackie",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "For time",
+    "moves": [
+      "1,000-meter row",
+      "50 thrusters (45/35 lb)",
+      "30 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale thruster and pull-ups; shorten row"
+  },
+  {
+    "name": "Karen",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "For time",
+    "moves": [
+      "150 wall-ball shots (20/14 lb to 10/9 ft)"
+    ],
+    "bodyweight": false,
+    "scale": "Lighter ball; lower target; reduce reps"
+  },
+  {
+    "name": "Kelly",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 45,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "Run 400 meters",
+      "30 box jumps (24/20 in)",
+      "30 wall-ball shots (20/14 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Step-ups; lighter ball; shorten run"
+  },
+  {
+    "name": "Linda",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 30,
+    "scheme": "10-9-8-7-6-5-4-3-2-1 reps of",
+    "moves": [
+      "Deadlift (1\u00bd bodyweight)",
+      "Bench press (bodyweight)",
+      "Clean (\u00be bodyweight)"
+    ],
+    "bodyweight": false,
+    "scale": "Use fixed loads ~ bodyweight ratios; reduce top set"
+  },
+  {
+    "name": "Mary",
+    "group": "Girl",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "5 handstand push-ups",
+      "10 pistols (alternating)",
+      "15 pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Pike HSPU; assisted pistols; band pull-ups"
+  },
+  {
+    "name": "Nancy",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 25,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "Run 400 meters",
+      "15 overhead squats (95/65 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale OHS; PVC/empty bar; shorten run"
+  },
+  {
+    "name": "Nicole",
+    "group": "Girl",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Run 400 meters",
+      "Max-rep pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Band/jumping pull-ups; shorten run"
+  },
+  {
+    "name": "Amanda",
+    "group": "Girl",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "9-7-5 reps of",
+    "moves": [
+      "Muscle-ups",
+      "Squat snatches (135/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Pull-up + dip for MU; scale snatch"
+  },
+  {
+    "name": "JT",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "21-15-9 reps of",
+    "moves": [
+      "Handstand push-ups",
+      "Ring dips",
+      "Push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Michael",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Run 800 meters",
+      "50 back extensions",
+      "50 sit-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Murph",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "For time",
+    "moves": [
+      "1-mile run",
+      "100 pull-ups",
+      "200 push-ups",
+      "300 air squats",
+      "1-mile run"
+    ],
+    "bodyweight": true,
+    "scale": "Partition pull-ups/push-ups/squats as needed; Rx wears 20/14 lb vest or body armor"
+  },
+  {
+    "name": "Daniel",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "50 pull-ups",
+      "400-meter run",
+      "21 thrusters (95/65 lb)",
+      "800-meter run",
+      "21 thrusters (95/65 lb)",
+      "400-meter run",
+      "50 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Josh",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "21 overhead squats (95/65 lb)",
+      "42 pull-ups",
+      "15 overhead squats (95/65 lb)",
+      "30 pull-ups",
+      "9 overhead squats (95/65 lb)",
+      "18 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jason",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "100 squats",
+      "5 muscle-ups",
+      "75 squats",
+      "10 muscle-ups",
+      "50 squats",
+      "15 muscle-ups",
+      "25 squats",
+      "20 muscle-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Badger",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "30 squat cleans (95/65 lb)",
+      "30 pull-ups",
+      "Run 800 meters"
+    ],
+    "bodyweight": false,
+    "scale": "Scale clean load and pull-ups; shorten run"
+  },
+  {
+    "name": "Joshie",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "21 dumbbell snatches, right arm (40/25 lb)",
+      "21 L pull-ups",
+      "21 dumbbell snatches, left arm (40/25 lb)",
+      "21 L pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Nate",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "2 muscle-ups",
+      "4 handstand push-ups",
+      "8 kettlebell swings (70/53 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale muscle-ups to C2B + dip; scale HSPU and KB"
+  },
+  {
+    "name": "Randy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "For time",
+    "moves": [
+      "75 power snatches (75/55 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale snatch load; break sets as needed"
+  },
+  {
+    "name": "Crossfit Hero Workouts",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "TOMMY V",
+      "21 thrusters",
+      "12 rope climbs",
+      "15 thrusters",
+      "9 rope climbs",
+      "9 thrusters",
+      "6 rope climbs"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 115 lb, 15-foot rope; Women: 75 lb, 15-foot rope"
+  },
+  {
+    "name": "Griff",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 800 meters",
+      "Run 400 meters backwards",
+      "Run 800 meters",
+      "Run 400 meters backwards"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Ryan",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "7 muscle-ups",
+      "21 burpees"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Erin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "15 dumbbell split cleans (40/30 lb)",
+      "21 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Mr. Joshua",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "Run 400 meters",
+      "30 GHD sit-ups",
+      "15 deadlifts (250/175 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "DT",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "12 deadlifts (155/105 lb)",
+      "9 hang power cleans (155/105 lb)",
+      "6 push jerks (155/105 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale barbell load; reduce rounds if needed"
+  },
+  {
+    "name": "Danny",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "30 box jumps (24/20 in)",
+      "20 push presses (115/75 lb)",
+      "30 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale barbell and box height; band pull-ups"
+  },
+  {
+    "name": "Hansen",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "30 kettlebell swings (70/53 lb)",
+      "30 burpees",
+      "30 GHD sit-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Tyler",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "7 muscle-ups",
+      "21 sumo deadlift high pulls (95/65 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Lumberjack 20",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "For time",
+    "moves": [
+      "20 deadlifts (275/185 lb)",
+      "Run 400 meters",
+      "20 kettlebell swings (70/53 lb)",
+      "Run 400 meters",
+      "20 overhead squats (115/75 lb)",
+      "Run 400 meters",
+      "20 burpees",
+      "Run 400 meters",
+      "20 chest-to-bar pull-ups",
+      "Run 400 meters",
+      "20 box jumps (24/20 in)",
+      "Run 400 meters",
+      "20 dumbbell squat cleans (45/30 lb)",
+      "Run 400 meters"
+    ],
+    "bodyweight": false,
+    "scale": "Scale all loads and box height; shorten runs as needed"
+  },
+  {
+    "name": "Garrett",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "75 squats",
+      "25 ring handstand push-ups",
+      "25 L pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "War Frank",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "25 muscle-ups",
+      "100 squats",
+      "35 GHD sit-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "McGhee",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 30,
+    "scheme": "AMRAP 30 min",
+    "moves": [
+      "As many rounds as possible in",
+      "30 minutes of:",
+      "5 deadlifts",
+      "13 push-ups",
+      "9 box jumps"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 275-lb barbell, 24-inch box; Women: 185-lb barbell, 20-inch box"
+  },
+  {
+    "name": "Paul",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "50 double-unders",
+      "35 knees-to-elbows",
+      "20-yard overhead walk"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jerry",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 1 mile",
+      "Row 2K",
+      "Run 1 mile"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Nutts",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "10 handstand push-ups",
+      "15 deadlifts",
+      "25 box jumps",
+      "50 pull-ups",
+      "100 wall-ball shots",
+      "200 double-unders",
+      "Run 400 meters with a plate box, 14-lb medicine ball to 9 feet, 25-lb plate box, 20-lb medicine ball to 10 feet, 45-lb plate"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 250-lb deadlifts, 30-inch; Women: 175-lb deadlifts, 24-inch"
+  },
+  {
+    "name": "Arnie",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "21 Turkish get-ups, right arm (70/53 lb)",
+      "50 kettlebell swings (70/53 lb)",
+      "21 overhead squats, left arm (70/53 lb)",
+      "50 kettlebell swings (70/53 lb)",
+      "21 overhead squats, right arm (70/53 lb)",
+      "50 kettlebell swings (70/53 lb)",
+      "21 Turkish get-ups, left arm (70/53 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "The Seven",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "7 handstand push-ups",
+      "7 thrusters",
+      "7 knees-to-elbows",
+      "7 deadlifts",
+      "7 burpees",
+      "7 kettlebell swings",
+      "7 pull-ups deadlifts, 53-lb kettlebell deadlifts, 70-lb kettlebell"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb thrusters, 245-lb; Women: 95-lb thrusters, 165-lb"
+  },
+  {
+    "name": "RJ",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "Run 800 meters",
+      "5 rope climbs to 15 feet",
+      "50 push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Johnson",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "9 deadlifts",
+      "8 muscle-ups",
+      "9 squat cleans squat cleans squat cleans"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 245-lb deadlifts, 155-lb; Women: 165-lb deadlifts, 105-lb"
+  },
+  {
+    "name": "Roy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "15 deadlifts",
+      "20 box jumps",
+      "25 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 225-lb deadlifts, 24-inch box; Women: 155-lb deadlifts, 20-inch box"
+  },
+  {
+    "name": "Adambrown",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "2 rounds for time",
+    "moves": [
+      "24 deadlifts (295/95 lb)",
+      "24 box jumps (24/20 in)",
+      "24 wall-ball shots (20/14 lb)",
+      "24 bench presses (195/135 lb)",
+      "24 box jumps (24/20 in)",
+      "24 wall-ball shots (20/14 lb)",
+      "24 cleans (145/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Men use heavier deadlift (295); women 95 \u2014 scale all barbell loads"
+  },
+  {
+    "name": "Coe",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "10 rounds for time",
+    "moves": [
+      "10 thrusters (95/65 lb)",
+      "10 ring push-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Severin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "For time",
+    "moves": [
+      "50 strict pull-ups",
+      "100 hand-release push-ups",
+      "Run 5K"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb vest; Women: 14-lb vest; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Helton",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Run 800 meters",
+      "30 dumbbell squat cleans",
+      "30 burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 50-lb dumbbells; Women: 35-lb dumbbells"
+  },
+  {
+    "name": "Jack",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "10 push presses",
+      "10 kettlebell swings",
+      "10 box jumps kettlebell, 20-inch box kettlebell, 24-inch box"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 115-lb barbell, 53-lb; Women: 75-lb barbell, 35-lb"
+  },
+  {
+    "name": "Forrest",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "20 L pull-ups",
+      "30 toes-to-bars",
+      "40 burpees",
+      "Run 800 meters"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Brenton",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "100-foot bear crawl",
+      "100-foot standing broad jump",
+      "5 broad jumps. If you\u2019ve got a 20-lb vest or body armor, wear it."
+    ],
+    "bodyweight": false,
+    "scale": "Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Blake",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "100-foot overhead walking lunge",
+      "30 box jumps",
+      "20 wall-ball shots",
+      "10 handstand push-ups",
+      "9-foot target",
+      "10-foot target"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 45-lb plate, 24-inch box,; Women: 25-lb plate, 20-inch box,"
+  },
+  {
+    "name": "Collin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 42,
+    "scheme": "6 rounds for time",
+    "moves": [
+      "400-meter sandbag carry",
+      "12 push presses",
+      "12 box jumps",
+      "12 sumo deadlift high pulls press, 20-inch box, 65-lb sumo deadlift high pull press, 24-inch box, 95-lb sumo deadlift high pull"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 50-lb sandbag, 115-lb push; Women: 35-lb sandbag, 75-lb push"
+  },
+  {
+    "name": "Thompson",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "10 rounds for time",
+    "moves": [
+      "1 rope climb to 15 feet",
+      "29 back squats",
+      "10-meter barbell farmers carry farmers carry farmers carry",
+      "Begin the rope climbs seated on the floor."
+    ],
+    "bodyweight": false,
+    "scale": "Men: 95-lb back squat, 135-lb; Women: 65-lb back squat, 95-lb"
+  },
+  {
+    "name": "Whitten",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "22 kettlebell swings",
+      "22 box jumps",
+      "400-meter run",
+      "22 burpees",
+      "22 wall-ball shots box, 14-lb medicine ball to a",
+      "9-foot target box, 20-lb medicine ball to a",
+      "10-foot target"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 72-lb kettlebell, 24-inch; Women: 53-lbkettlebell, 20-inch"
+  },
+  {
+    "name": "Bull",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 15,
+    "scheme": "2 rounds for time",
+    "moves": [
+      "200 double-unders",
+      "50 overhead squats",
+      "50 pull-ups",
+      "1-mile run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb barbell; Women: 95-lb barbell"
+  },
+  {
+    "name": "Rankel",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "6 deadlifts",
+      "7 burpee pull-ups",
+      "10 kettlebell swings",
+      "200-meter run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 225-lb barbell,; Women: 155-lb barbell, 53-lb kettlebell"
+  },
+  {
+    "name": "Ledesma",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "5 parallette handstand push-ups",
+      "10 toes-to-rings",
+      "15 medicine-ball cleans"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball; Women: 14-lb medicine ball"
+  },
+  {
+    "name": "Wittman",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "15 kettlebell swings",
+      "15 power cleans",
+      "15 box jumps barbell, 20-inch box barbell, 24-inch box"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 53-lb kettlebell, 95-lb; Women: 35-lb kettlebell, 65-lb"
+  },
+  {
+    "name": "McCluskey",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "3 rounds of:",
+      "9 muscle-ups",
+      "15 burpee pull-ups",
+      "21 pull-ups",
+      "Run 800 meters"
+    ],
+    "bodyweight": true,
+    "scale": "Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Weaver",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "10 L pull-ups",
+      "15 push-ups",
+      "15 chest-to-bar pull-ups",
+      "15 push-ups",
+      "20 pull-ups",
+      "15 push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hammer",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "5 rounds, each for time, of:",
+      "5 power cleans (135/95 lb)",
+      "10 front squats (135/95 lb)",
+      "5 jerks (135/95 lb)",
+      "20 pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Abbate",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "1-mile run",
+      "21 clean and jerks (155/105 lb)",
+      "800-meter run",
+      "21 clean and jerks (155/105 lb)",
+      "1-mile run"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Moore",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "1 rope climb to 15 feet",
+      "Run 400 meters",
+      "Max-rep handstand push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Wilmot",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 42,
+    "scheme": "6 rounds for time",
+    "moves": [
+      "50 squats",
+      "25 ring dips"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Small",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Row 1,000 meters",
+      "50 burpees",
+      "50 box jumps",
+      "Run 800 meters"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 24-inch box; Women: 20-inch box"
+  },
+  {
+    "name": "Morrison",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "50-40-30-20-10 reps of",
+    "moves": [
+      "Wall-ball shots",
+      "Box jumps",
+      "Kettlebell swings",
+      "9-foot target, 20-inch box,",
+      "10-foot target, 24-inch box,"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball to a; Women: 14-lb medicine ball to a"
+  },
+  {
+    "name": "Manion",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "Run 400 meters",
+      "29 back squat (135/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Gator",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 56,
+    "scheme": "8 rounds for time",
+    "moves": [
+      "5 front squat (185/125 lb)",
+      "26 ring push-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Bradley",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "10 rounds for time",
+    "moves": [
+      "Sprint 100 meters",
+      "10 pull-ups",
+      "Sprint 100 meters",
+      "10 burpees"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Meadows",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "20 muscle-ups",
+      "25 lowers from an inverted hang on the rings, slowly, with straight body and arms",
+      "30 ring handstand push-ups",
+      "35 ring rows",
+      "40 ring push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Santiago",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "18 dumbbell hang squat cleans",
+      "18 pull-ups",
+      "10 power cleans",
+      "10 handstand push-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 35-lb dumbbells,; Women: 20-lb dumbbells,"
+  },
+  {
+    "name": "Carse",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "21-18-15-12-9-6-3 reps of",
+    "moves": [
+      "Squat cleans",
+      "Double-unders",
+      "Deadlifts",
+      "Box jumps",
+      "50-meter bear crawl. deadlift, 20-inch box deadlift, 24-inch box"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb squat clean, 185-lb; Women: 95-lb squat clean, 125-lb"
+  },
+  {
+    "name": "Bradshaw",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "10 rounds for time",
+    "moves": [
+      "3 handstand push-ups",
+      "6 deadlifts (225/155 lb)",
+      "12 pull-ups",
+      "24 double-unders"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Santora",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "3 rounds for reps of:",
+      "1 minute of squat cleans",
+      "1 minute of 20-foot shuttle sprints (20 feet forward + 20 feet backward = 1 rep)",
+      "1 minute of deadlifts",
+      "1 minute of burpees",
+      "1 minute of jerks"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 155-lb squat cleans, 245-lb; Women: 105-lb squat cleans, 165-lb"
+  },
+  {
+    "name": "Wood",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "400-meter run",
+      "10 burpee box jumps",
+      "10 sumo deadlift high pulls",
+      "10 thrusters"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 24-inch box, 95-lb barbell; Women: 20-inch box, 65-lb barbell"
+  },
+  {
+    "name": "Hidalgo",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 2 miles",
+      "20 squat cleans",
+      "20 box jumps",
+      "20 overhead walking lunges",
+      "20 box jumps",
+      "20 squat cleans",
+      "Run 2 miles box, 25-lb plate box, 45-lb plate"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 35-lb barbell, 24-inch; Women: 95-lb barbell, 20-inch; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Ricky",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "10 pull-ups",
+      "5 dumbbell deadlifts",
+      "8 push presses"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 75-lb dumbbells,; Women: 50-lb dumbbells,"
+  },
+  {
+    "name": "Dae Han",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Run 800 meters with an empty barbell",
+      "3 rope climbs",
+      "12 thrusters"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 15-foot rope climb,; Women: 15-foot rope climb,"
+  },
+  {
+    "name": "Desforges",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "12 deadlifts",
+      "20 pull-ups",
+      "12 clean and jerks",
+      "20 knees-to-elbows clean and jerks clean and jerks"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 225-lb deadlifts, 135-lb; Women: 155-lb deadlifts, 95-lb"
+  },
+  {
+    "name": "Rahoi",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 12,
+    "scheme": "AMRAP 12 min",
+    "moves": [
+      "12 box jumps",
+      "6 thrusters",
+      "6 bar-facing burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 24-inch box, 95-lb thrusters; Women: 20-inch box, 65-lb thrusters"
+  },
+  {
+    "name": "Klepto",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "27 box jumps",
+      "20 burpees",
+      "11 squat cleans"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 24-inch box, 145-lb cleans; Women: 20-inch box, 95-lb cleans"
+  },
+  {
+    "name": "Del",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "25 burpees",
+      "Run 400 meters with a medicine ball",
+      "25 weighted pull-ups with a dumbbell",
+      "Run 400 meters with a medicine ball",
+      "25 handstand push-ups",
+      "Run 400 meters with a medicine ball",
+      "25 chest-to-bar pull-ups",
+      "Run 400 meters with a medicine ball",
+      "25 burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball,; Women: 14-lb medicine ball,"
+  },
+  {
+    "name": "Pheezy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "5 front squats",
+      "18 pull-ups",
+      "5 deadlifts",
+      "18 toes-to-bars",
+      "5 push jerks",
+      "18 hand-release push-ups deadlifts, 115-lb push jerks deadlifts, 165-lb push jerks"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 165-lb front squats, 225-lb; Women: 115-lb front squats, 155-lb"
+  },
+  {
+    "name": "J.J.",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "1 squat clean (185/125 lb)",
+      "10 parallette handstand push-ups",
+      "2 squat cleans (185/125 lb)",
+      "9 parallette handstand push-ups",
+      "3 squat cleans (185/125 lb)",
+      "8 parallette handstand push-ups",
+      "4 squat cleans (185/125 lb)",
+      "7 parallette handstand push-ups",
+      "5 squat cleans (185/125 lb)",
+      "6 parallette handstand push-ups",
+      "6 squat cleans (185/125 lb)",
+      "5 parallette handstand push-ups",
+      "7 squat cleans (185/125 lb)",
+      "4 parallette handstand push-ups",
+      "8 squat cleans (185/125 lb)",
+      "3 parallette handstand push-ups",
+      "9 squat cleans (185/125 lb)",
+      "2 parallette handstand push-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jag 28",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 800 meters",
+      "28 kettlebell swings (70/53 lb)",
+      "28 strict pull-ups",
+      "28 kettlebell clean and jerks (70/53 lb)",
+      "28 strict pull-ups",
+      "Run 800 meters"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Nick",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "12 rounds for time",
+    "moves": [
+      "10 dumbbell hang squat cleans (45/30 lb)",
+      "6 handstand push-ups on dumbbells (45/30 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Strange",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 56,
+    "scheme": "8 rounds for time",
+    "moves": [
+      "600-meter run",
+      "11 weighted pull-ups",
+      "11 walking lunges with two kettlebells (53/35 lb)",
+      "11 kettlebell thrusters (53/35 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Tumilson",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 56,
+    "scheme": "8 rounds for time",
+    "moves": [
+      "Run 200 meters",
+      "11 dumbbell burpee deadlifts"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 60-lb dumbbells; Women: 45-lb dumbbells"
+  },
+  {
+    "name": "Ship",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "9 rounds for time",
+    "moves": [
+      "7 squat cleans",
+      "8 burpee box jumps"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb cleans, 36-inch box; Women: 125-lb cleans, 30-inch box"
+  },
+  {
+    "name": "Jared",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "Run 800 meters",
+      "40 pull-ups",
+      "70 push-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Tully",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "Swim 200 meters",
+      "23 dumbbell squat cleans"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 40-lb dumbbells; Women: 30-lb dumbbells"
+  },
+  {
+    "name": "Holleyman",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "30 rounds for time",
+    "moves": [
+      "5 wall-ball shots",
+      "3 handstand push-ups",
+      "1 power clean"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball to 10 feet,; Women: 14-lb medicine ball to 9 feet,"
+  },
+  {
+    "name": "Adrian",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "3 forward rolls",
+      "5 wall climbs",
+      "7 toes-to-bars",
+      "9 box jumps"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 30-inch box; Women: 24-inch box"
+  },
+  {
+    "name": "Glen",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "30 clean and jerks",
+      "Run 1 mile",
+      "10 rope climbs to 15 feet",
+      "Run 1 mile",
+      "100 burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb clean and jerks; Women: 95-lb clean and jerks"
+  },
+  {
+    "name": "Tom",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 25,
+    "scheme": "AMRAP 25 min",
+    "moves": [
+      "7 muscle-ups",
+      "11 thrusters (155/105 lb)",
+      "14 toes-to-bars"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Clovis",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "For time",
+    "moves": [
+      "Run 10 miles",
+      "150 burpee pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Partition reps as needed"
+  },
+  {
+    "name": "Weston",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "Row 1,000 meters",
+      "200-meter farmers carry",
+      "50-meter dumbbell waiters walk, right arm",
+      "50-meter dumbbell waiters walk, left arm"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 45-lb dumbbells; Women: 30-lb dumbbells"
+  },
+  {
+    "name": "Loredo",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 42,
+    "scheme": "6 rounds for time",
+    "moves": [
+      "24 squats",
+      "24 push-ups",
+      "24 walking lunge steps",
+      "Run 400 meters"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Sean",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "10 rounds for time",
+    "moves": [
+      "11 chest-to-bar pull-ups",
+      "22 front squats (75/55 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hortman",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 45,
+    "scheme": "AMRAP 45 min",
+    "moves": [
+      "Run 800 meters",
+      "80 squats",
+      "8 muscle-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hamilton",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "Row 1,000 meters",
+      "50 push-ups",
+      "Run 1,000 meters",
+      "50 pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Zeus",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "30 wall-ball shots",
+      "30 sumo deadlift high pulls",
+      "30 box jumps",
+      "30 push presses",
+      "30-calorie row",
+      "30 push-ups",
+      "10 back squats target, 55-lb barbell, 20-inch box, bodyweight back squat to a 10-foot target, 75-lb barbell, 24-inch box, bodyweight back squat"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball; Women: 14-lb medicine ball to a 9-foot"
+  },
+  {
+    "name": "Barraza",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 18,
+    "scheme": "AMRAP 18 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "18 minutes of:",
+      "Run 200 meters",
+      "9 deadlifts (275/185 lb)",
+      "6 burpee bar muscle-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jorge",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "30 GHD sit-ups",
+      "15 squat cleans (155/105 lb)",
+      "24 GHD sit-ups",
+      "12 squat cleans (155/105 lb)",
+      "18 GHD sit-ups",
+      "9 squat cleans (155/105 lb)",
+      "12 GHD sit-ups",
+      "6 squat cleans (155/105 lb)",
+      "6 GHD sit-ups",
+      "3 squat cleans (155/105 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Schmalls",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 800 meters",
+      "2 rounds of:",
+      "50 burpees",
+      "40 pull-ups",
+      "30 single-leg squats",
+      "20 kettlebell swings",
+      "10 handstand push-ups",
+      "Run 800 meters"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 53-lb kettlebell; Women: 35-lb kettlebell"
+  },
+  {
+    "name": "Brehm",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "10 rope climbs to 15 feet",
+      "20 back squats (225/155 lb)",
+      "30 handstand push-ups",
+      "40-calorie row"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Omar",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "10 thrusters (95/65 lb)",
+      "15 bar-facing burpees",
+      "20 thrusters (95/65 lb)",
+      "25 bar-facing burpees",
+      "30 thrusters (95/65 lb)",
+      "35 bar-facing burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Gallant",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "1-mile run with a medicine ball",
+      "60 burpee pull-ups",
+      "800-meter run with a medicine ball",
+      "30 burpee pull-ups",
+      "400-meter run with a medicine ball",
+      "15 burpee pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball; Women: 14-lb medicine ball"
+  },
+  {
+    "name": "Bruck",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "400-meter run",
+      "24 back squats",
+      "24 jerks"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb back squat, 135-lb jerk; Women: 125-lb back squat, 95-lb jerk"
+  },
+  {
+    "name": "Smykowski",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 6K",
+      "60 burpee pull-ups"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Donny",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "21-15-9-9-15-21 reps of",
+    "moves": [
+      "Deadlifts (225/155 lb)",
+      "Burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Dobogai",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "8 muscle-ups",
+      "22-yard farmers carry"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 50-lb dumbbells; Women: 35-lb dumbbells"
+  },
+  {
+    "name": "Roney",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "200-meter run",
+      "11 thrusters",
+      "200-meter run",
+      "11 push presses",
+      "200-meter run",
+      "11 bench presses"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb barbell; Women: 95-lb barbell"
+  },
+  {
+    "name": "The Don",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "66 deadlifts",
+      "66 box jump",
+      "66 kettlebell swings",
+      "66 knees-to-elbows",
+      "66 sit-ups",
+      "66 pull-ups",
+      "66 thrusters",
+      "66 wall-ball shots",
+      "66 burpees",
+      "66 double-unders box, 35-lb kettlebell, 35-lb thruster, 14-lb medicine ball to a",
+      "9-foot target box, 53-lb kettlebell, 55-lb thruster, 20-lb medicine ball to a",
+      "10-foot target"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 110-lb deadlift, 24-inch; Women: 70-lb deadlift, 20-inch"
+  },
+  {
+    "name": "Dragon",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "For time",
+    "moves": [
+      "Run 5K",
+      "4 minutes to find",
+      "4-rep-max deadlift",
+      "Run 5K",
+      "4 minutes to find 4-rep- max push jerk"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Walsh",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "22 burpee pull-ups",
+      "22 back squats",
+      "200-meter run with a plate overhead"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb barbell, 45-lb plate; Women: 125-lb barbell, 25-lb plate"
+  },
+  {
+    "name": "Lee",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "400-meter run",
+      "1 deadlift",
+      "3 squat cleans",
+      "5 push jerks",
+      "3 muscle-ups",
+      "1 rope climb to 15 feet clean, 125-lb push jerk clean, 185-lb push jerk"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 345-lb deadlift, 185-lb squat; Women: 225-lb deadlift, 125-lb squat"
+  },
+  {
+    "name": "Coffey",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "800-meter run",
+      "50 back squats (135/95 lb)",
+      "50 bench presses (135/95 lb)",
+      "800-meter run",
+      "35 back squats (135/95 lb)",
+      "35 bench presses (135/95 lb)",
+      "800-meter run",
+      "20 back squats (135/95 lb)",
+      "20 bench presses (135/95 lb)",
+      "800-meter run",
+      "1 muscle-up"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "DG",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 10,
+    "scheme": "AMRAP 10 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "10 minutes of:",
+      "8 toes-to-bars",
+      "8 dumbbell thrusters",
+      "12 dumbbell walking lunges"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 35-lb dumbbells; Women: 20-lb dumbbells"
+  },
+  {
+    "name": "TK",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "8 strict pull-ups",
+      "8 box jumps",
+      "12 kettlebell swings"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 36-inch box, 70-lb kettlebell; Women: 30-inch box, 53-lb kettlebell"
+  },
+  {
+    "name": "Taylor",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "400-meter run",
+      "5 burpee muscle-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb vest; Women: 14-lb vest; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Justin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "30-20-10 reps of",
+    "moves": [
+      "Bodyweight back squats",
+      "Bodyweight bench presses",
+      "Strict pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Nukes",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "8 minutes to complete:",
+      "1-mile run",
+      "Max reps deadlifts",
+      "Then, 10 minutes to complete:",
+      "1-mile run",
+      "Max reps power cleans",
+      "Then, 12 minutes to complete:",
+      "1-mile run",
+      "Max reps overhead squats",
+      "Do not rest between rounds. clean, 95-lb overhead squat clean, 135-lb overhead squat"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 315-lb deadlift, 225-lb power; Women: 205-lb deadlift, 155-lb power"
+  },
+  {
+    "name": "Zembiec",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "11 back squats",
+      "7 strict burpee pull-ups",
+      "400-meter run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb barbell; Women: 125-lb barbell"
+  },
+  {
+    "name": "Alexander",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "31 back squats (135/95 lb)",
+      "12 power cleans (185/125 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale squat and clean loads; reduce rounds"
+  },
+  {
+    "name": "Bell",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "21 deadlifts",
+      "15 pull-ups",
+      "9 front squats"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb barbell; Women: 125-lb barbell"
+  },
+  {
+    "name": "JBo",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 28,
+    "scheme": "AMRAP 28 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "28 minutes of:",
+      "9 overhead squats",
+      "1 legless rope climb to 15 feet, beginning from seated",
+      "12 bench presses"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 115-lb barbell; Women: 75-lb barbell"
+  },
+  {
+    "name": "Kevin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "32 deadlifts",
+      "32 hanging hip touches, alternating arms",
+      "800-meter running farmers carry"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb barbell,; Women: 125-lb barbell,"
+  },
+  {
+    "name": "Rocket",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 30,
+    "scheme": "AMRAP 30 min",
+    "moves": [
+      "50-yard swim",
+      "10 push-ups",
+      "15 squats"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Riley",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 1.5 miles",
+      "150 burpees",
+      "Run 1.5 miles"
+    ],
+    "bodyweight": true,
+    "scale": "Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Feeks",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "2 100-meter shuttle sprints",
+      "2 dumbbell squat clean thrusters",
+      "4 100-meter shuttle sprints",
+      "4 dumbbell squat clean thrusters",
+      "6 100-meter shuttle sprints",
+      "6 dumbbell squat clean thrusters",
+      "8 100-meter shuttle sprints",
+      "8 dumbbell squat clean thrusters",
+      "10 100-meter shuttle sprints",
+      "10 dumbbell squat clean thrusters",
+      "12 100-meter shuttle sprints",
+      "12 dumbbell squat clean thrusters",
+      "14 100-meter shuttle sprints",
+      "14 dumbbell squat clean thrusters",
+      "16 100-meter shuttle sprints",
+      "16 dumbbell squat clean thrusters"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 65-lb dumbbells; Women: 45-lb dumbbells"
+  },
+  {
+    "name": "Ned",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "11 bodyweight back squats",
+      "1,000-meter row"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Ozzy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "11 deficit handstand push-ups",
+      "1,000-meter run"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jenny",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "20 overhead squats",
+      "20 back squats",
+      "400-meter run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 45-lb barbell; Women: 35-lb barbell"
+  },
+  {
+    "name": "Spehar",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "100 thrusters (135/95 lb)",
+      "100 chest-to-bar pull-ups",
+      "Run 6 miles"
+    ],
+    "bodyweight": false,
+    "scale": "Partition reps as needed"
+  },
+  {
+    "name": "Luke",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 400 meters",
+      "15 clean and jerks",
+      "Run 400 meters",
+      "30 toes-to-bars",
+      "Run 400 meters",
+      "45 wall-ball shots",
+      "Run 400 meters",
+      "45 kettlebell swings",
+      "Run 400 meters",
+      "30 ring dips",
+      "Run 400 meters",
+      "15 front-rack weighted lunges",
+      "Run 400 meters medicine ball to a 9-foot target,"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 155-lb barbell, 20-lb; Women: 105-lb barbell, 14-lb"
+  },
+  {
+    "name": "Robbie",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 25,
+    "scheme": "AMRAP 25 min",
+    "moves": [
+      "8 freestanding handstand push-ups",
+      "1 L-sit rope climb to 15 feet"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Shawn",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 5 miles",
+      "Run in 5-minute intervals, stopping after each to perform",
+      "50 squats and 50 push-ups before beginning the next",
+      "5-minute run interval."
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Foo",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "13 bench presses (170/110 lb)",
+      "Then, complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "7 chest-to-bar pull-ups",
+      "77 double-unders",
+      "2 squat clean thrusters (170/110 lb)",
+      "28 sit-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Bowen",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "800-meter run",
+      "7 deadlifts",
+      "10 burpee pull-ups",
+      "14 single-arm kettlebell thrusters, 7 each arm",
+      "20 box jumps kettlebell, 20-inch box kettlebell, 24-inch box"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 275-lb barbell, 53-lb; Women: 185-lb barbell, 35-lb"
+  },
+  {
+    "name": "Gaza",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "35 kettlebell swings",
+      "30 push-ups",
+      "25 pull-ups",
+      "20 box jumps",
+      "1-mile run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 53-lb kettlebell, 30-inch box; Women: 35-lb kettlebell, 24-inch box"
+  },
+  {
+    "name": "Capoot",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "100 push-ups",
+      "Run 800 meters",
+      "75 push-ups",
+      "Run 1,200 meters",
+      "50 push-ups",
+      "Run 1,600 meters",
+      "25 push-ups",
+      "Run 2,000 meters"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hall",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "3 cleans",
+      "200-meter sprint",
+      "20 kettlebell snatches, 10 each arm"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 225-lb barbell,; Women: 155-lb barbell, 35-lb kettlebell"
+  },
+  {
+    "name": "Servais",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 1.5 miles",
+      "Then, 8 rounds of:",
+      "19 pull-ups",
+      "19 push-ups",
+      "19 burpees",
+      "400-meter sandbag carry",
+      "1-mile farmers carry"
+    ],
+    "bodyweight": false,
+    "scale": "Men: Heavy sandbag,; Women: Heavy sandbag,"
+  },
+  {
+    "name": "PK",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "10 back squats",
+      "10 deadlifts",
+      "400-meter sprint"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 225-lb back squats,; Women: 155-lb back squats,"
+  },
+  {
+    "name": "Marco",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "21 pull-ups",
+      "15 handstand push-ups",
+      "9 thrusters (135/95 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Ren\u00e9",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 49,
+    "scheme": "7 rounds for time",
+    "moves": [
+      "400-meter run",
+      "21 walking lunges",
+      "15 pull-ups",
+      "9 burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb weight vest; Women: 14-lb weight vest; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Pike",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "20 thrusters (75/55 lb)",
+      "10 strict ring dips",
+      "20 push-ups",
+      "10 strict handstand push-ups",
+      "50-meter bear crawl"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Jennifer",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 26,
+    "scheme": "AMRAP 26 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "26 minutes of:",
+      "10 pull-ups",
+      "15 kettlebell swings",
+      "20 box jumps"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 53-lb kettlebell, 24-inch box; Women: 35-lb kettlebell, 20-inch box"
+  },
+  {
+    "name": "Horton",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 60,
+    "scheme": "9 rounds for time",
+    "moves": [
+      "9 rounds for time, with a partner, of:",
+      "9 bar muscle-ups",
+      "11 clean and jerks, 105/155 lb",
+      "50-yard buddy carry",
+      "Share the work with your partner however you choose.",
+      "One person works at a time."
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Scooter",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 30,
+    "scheme": "AMRAP 30 min",
+    "moves": [
+      "On a 35-minute clock with a partner, complete as many rounds and reps as possible in",
+      "30 minutes of:",
+      "30 double-unders",
+      "15 pull-ups",
+      "15 push-ups",
+      "100-meter sprint",
+      "Then, 5 minutes to find a 1-rep- max partner deadlift",
+      "For the AMRAP, have one partner work while the other rests, switching after a full round is completed. If you\u2019re performing without a partner, rest 60 seconds between each round, and find a regular 1-rep- max deadlift."
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Matt 16",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "16 deadlifts",
+      "16 hang power cleans",
+      "16 push presses",
+      "Run 800 meters",
+      "16 deadlifts",
+      "16 hang power cleans",
+      "16 push presses",
+      "Run 800 meters",
+      "16 deadlifts",
+      "16 hang power cleans",
+      "16 push presses power clean, 95-lb push press power clean, 135-lb push press"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 275-lb deadlift, 185-lb hang; Women: 185-lb deadlift, 125-lb hang"
+  },
+  {
+    "name": "T.U.P.",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 20,
+    "scheme": "15-12-9-6-3 reps of",
+    "moves": [
+      "Power cleans (135/95 lb)",
+      "Pull-ups",
+      "Front squats (135/95 lb)",
+      "Pull-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Harper",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 23,
+    "scheme": "AMRAP 23 min",
+    "moves": [
+      "9 chest-to-bar pull-ups",
+      "15 power cleans",
+      "21 squats",
+      "400-meter run with a plate"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 135-lb barbell, 45-lb plate; Women: 95-lb barbell, 25-lb plate"
+  },
+  {
+    "name": "Sisson",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "1 rope climb to 15 feet",
+      "5 burpees",
+      "200-meter run"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb weight vest; Women: 14-lb weight vest; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Big Sexy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "6 deadlifts",
+      "6 burpees",
+      "5 cleans",
+      "5 chest-to-bar pull-ups",
+      "4 thrusters",
+      "4 muscle-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 315-lb deadlift, 225-lb clean,; Women: 205-lb deadlift, 155-lb clean,"
+  },
+  {
+    "name": "Woehlke",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 21,
+    "scheme": "3 rounds for time",
+    "moves": [
+      "3 rounds, each for time, of:",
+      "4 jerks",
+      "5 front squats",
+      "6 power cleans",
+      "40 pull-ups",
+      "50 push-ups",
+      "60 sit-ups"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb barbell; Women: 125-lb barbell"
+  },
+  {
+    "name": "Maupin",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 28,
+    "scheme": "4 rounds for time",
+    "moves": [
+      "Run 800 meters",
+      "49 push-ups",
+      "49 sit-ups",
+      "49 squats"
+    ],
+    "bodyweight": true,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hildy",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "100-calorie row",
+      "75 thrusters",
+      "50 pull-ups",
+      "75 wall-ball shots",
+      "100-calorie row"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 45-lb barbell, 20-lb medicine; Women: 35-lb barbell, 14-lb; Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "T.J.",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "10 bench presses",
+      "10 strict pull-ups",
+      "Max-set thrusters",
+      "Repeat the triplet until you have completed 100 thrusters."
+    ],
+    "bodyweight": false,
+    "scale": "Men: 185-lb bench press,; Women: 125-lb bench press,"
+  },
+  {
+    "name": "Monti",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 35,
+    "scheme": "5 rounds for time",
+    "moves": [
+      "50 barbell step-ups",
+      "15 cleans",
+      "50 barbell step-ups",
+      "10 snatches"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 45-lb step-up, 20-inch box,; Women: 35-lb step-up, 20-inch box,"
+  },
+  {
+    "name": "DVB",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 1 mile with a medicine ball",
+      "Then, 8 rounds of:",
+      "10 wall-ball shots",
+      "1 rope climb",
+      "Run 800 meters with a medicine ball",
+      "Then, 4 rounds of:",
+      "10 wall-ball shots",
+      "1 rope climb",
+      "Run 400 meters with a medicine ball",
+      "Then 2 rounds of:",
+      "10 wall-ball shots",
+      "1 rope climb",
+      "9-foot target",
+      "10-foot target"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 20-lb medicine ball,; Women: 14-lb medicine ball,"
+  },
+  {
+    "name": "Marston",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "1 deadlift (405/275 lb)",
+      "10 toes-to-bars",
+      "15 bar-facing burpees"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Artie",
+    "group": "Hero",
+    "format": "AMRAP",
+    "minutes": 20,
+    "scheme": "AMRAP 20 min",
+    "moves": [
+      "Complete as many rounds and reps as possible in",
+      "20 minutes of:",
+      "5 pull-ups",
+      "10 push-ups",
+      "15 squats",
+      "5 pull-ups",
+      "10 thrusters (95/65 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+  },
+  {
+    "name": "Hollywood",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "Run 2,000 meters",
+      "22 wall-ball shots",
+      "22 muscle-ups",
+      "22 wall-ball shots",
+      "22 power cleans",
+      "22 wall-ball shots",
+      "Run 2,000 meters",
+      "9-foot target, 125-lb barbell",
+      "10-foot target, 185-lb barbell"
+    ],
+    "bodyweight": false,
+    "scale": "Men: 30-lb medicine ball to a; Women: 20-lb medicine ball to a"
+  },
+  {
+    "name": "Manuel",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "5 rounds of:",
+      "3 minutes of rope climbs",
+      "2 minutes of squats",
+      "2 minutes of push-ups",
+      "3 minutes to run 400 meters"
+    ],
+    "bodyweight": true,
+    "scale": "Wear 20/14 lb vest or body armor if available"
+  },
+  {
+    "name": "Fight Gone Bad",
+    "group": "Classic",
+    "format": "AMRAP",
+    "minutes": 17,
+    "scheme": "3 rounds + 1 min rest between rounds",
+    "moves": [
+      "1 min wall-ball shots (20/14 lb)",
+      "1 min sumo deadlift high pulls (75/55 lb)",
+      "1 min box jumps (20 in)",
+      "1 min push presses (75/55 lb)",
+      "1 min row (calories)",
+      "1 min rest"
+    ],
+    "bodyweight": false,
+    "scale": "Scale loads and box height; score is total reps across all stations"
+  },
+  {
+    "name": "Filthy Fifty",
+    "group": "Classic",
+    "format": "For time",
+    "minutes": 40,
+    "scheme": "For time",
+    "moves": [
+      "50 box jumps (24/20 in)",
+      "50 jumping pull-ups",
+      "50 kettlebell swings (35/26 lb)",
+      "50 walking lunges",
+      "50 knees-to-elbows",
+      "50 push presses (45/35 lb)",
+      "50 back extensions",
+      "50 wall-ball shots (20/14 lb)",
+      "50 burpees",
+      "50 double-unders"
+    ],
+    "bodyweight": false,
+    "scale": "Reduce to Filthy Thirty; scale KB/ball; single-unders 2:1"
+  }
+]
