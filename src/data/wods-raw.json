@@ -409,22 +409,21 @@
     "scale": "Scale snatch load; break sets as needed"
   },
   {
-    "name": "Crossfit Hero Workouts",
+    "name": "Tommy V",
     "group": "Hero",
     "format": "For time",
     "minutes": 40,
     "scheme": "For time",
     "moves": [
-      "TOMMY V",
-      "21 thrusters",
-      "12 rope climbs",
-      "15 thrusters",
-      "9 rope climbs",
-      "9 thrusters",
-      "6 rope climbs"
+      "21 thrusters (115/75 lb)",
+      "12 rope climbs (15 ft)",
+      "15 thrusters (115/75 lb)",
+      "9 rope climbs (15 ft)",
+      "9 thrusters (115/75 lb)",
+      "6 rope climbs (15 ft)"
     ],
     "bodyweight": false,
-    "scale": "Men: 115 lb, 15-foot rope; Women: 75 lb, 15-foot rope"
+    "scale": "Scale thruster; 3 pull-ups or rope pulls per climb"
   },
   {
     "name": "Griff",
@@ -562,6 +561,21 @@
     "scale": "Scale all loads and box height; shorten runs as needed"
   },
   {
+    "name": "Stephen",
+    "group": "Hero",
+    "format": "For time",
+    "minutes": 30,
+    "scheme": "30-25-20-15-10-5 reps of",
+    "moves": [
+      "GHD sit-ups",
+      "Back extensions",
+      "Knees-to-elbows",
+      "Stiff-legged deadlift (95/65 lb)"
+    ],
+    "bodyweight": false,
+    "scale": "Scale deadlift; reduce top sets"
+  },
+  {
     "name": "Garrett",
     "group": "Hero",
     "format": "For time",
@@ -596,14 +610,12 @@
     "minutes": 30,
     "scheme": "AMRAP 30 min",
     "moves": [
-      "As many rounds as possible in",
-      "30 minutes of:",
-      "5 deadlifts",
+      "5 deadlifts (275/185 lb)",
       "13 push-ups",
-      "9 box jumps"
+      "9 box jumps (24/20 in)"
     ],
     "bodyweight": false,
-    "scale": "Men: 275-lb barbell, 24-inch box; Women: 185-lb barbell, 20-inch box"
+    "scale": "Scale deadlift and box height"
   },
   {
     "name": "Paul",
@@ -645,8 +657,7 @@
       "25 box jumps",
       "50 pull-ups",
       "100 wall-ball shots",
-      "200 double-unders",
-      "Run 400 meters with a plate box, 14-lb medicine ball to 9 feet, 25-lb plate box, 20-lb medicine ball to 10 feet, 45-lb plate"
+      "200 double-unders"
     ],
     "bodyweight": false,
     "scale": "Men: 250-lb deadlifts, 30-inch; Women: 175-lb deadlifts, 24-inch"
@@ -708,14 +719,12 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
-      "9 deadlifts",
+      "9 deadlifts (245/165 lb)",
       "8 muscle-ups",
-      "9 squat cleans squat cleans squat cleans"
+      "9 squat cleans (155/105 lb)"
     ],
     "bodyweight": false,
-    "scale": "Men: 245-lb deadlifts, 155-lb; Women: 165-lb deadlifts, 105-lb"
+    "scale": "Scale deadlift/clean; substitute C2B + dip for muscle-ups"
   },
   {
     "name": "Roy",
@@ -797,14 +806,12 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
-      "10 push presses",
-      "10 kettlebell swings",
-      "10 box jumps kettlebell, 20-inch box kettlebell, 24-inch box"
+      "10 push presses (115/75 lb)",
+      "10 kettlebell swings (53/35 lb)",
+      "10 box jumps (24/20 in)"
     ],
     "bodyweight": false,
-    "scale": "Men: 115-lb barbell, 53-lb; Women: 75-lb barbell, 35-lb"
+    "scale": "Scale barbell, KB, and box height"
   },
   {
     "name": "Forrest",
@@ -937,8 +944,6 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "5 parallette handstand push-ups",
       "10 toes-to-rings",
       "15 medicine-ball cleans"
@@ -1640,8 +1645,6 @@
     "minutes": 18,
     "scheme": "AMRAP 18 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "18 minutes of:",
       "Run 200 meters",
       "9 deadlifts (275/185 lb)",
       "6 burpee bar muscle-ups"
@@ -1907,8 +1910,6 @@
     "minutes": 10,
     "scheme": "AMRAP 10 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "10 minutes of:",
       "8 toes-to-bars",
       "8 dumbbell thrusters",
       "12 dumbbell walking lunges"
@@ -1923,8 +1924,6 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "8 strict pull-ups",
       "8 box jumps",
       "12 kettlebell swings"
@@ -2028,8 +2027,6 @@
     "minutes": 28,
     "scheme": "AMRAP 28 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "28 minutes of:",
       "9 overhead squats",
       "1 legless rope climb to 15 feet, beginning from seated",
       "12 bench presses"
@@ -2139,8 +2136,6 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "20 overhead squats",
       "20 back squats",
       "400-meter run"
@@ -2219,18 +2214,16 @@
     "group": "Hero",
     "format": "AMRAP",
     "minutes": 20,
-    "scheme": "AMRAP 20 min",
+    "scheme": "Buy-in + AMRAP 20 min",
     "moves": [
       "13 bench presses (170/110 lb)",
-      "Then, complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "7 chest-to-bar pull-ups",
       "77 double-unders",
       "2 squat clean thrusters (170/110 lb)",
       "28 sit-ups"
     ],
     "bodyweight": false,
-    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+    "scale": "Scale bench/thruster loads; single-unders 2:1"
   },
   {
     "name": "Bowen",
@@ -2381,8 +2374,6 @@
     "minutes": 26,
     "scheme": "AMRAP 26 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "26 minutes of:",
       "10 pull-ups",
       "15 kettlebell swings",
       "20 box jumps"
@@ -2411,20 +2402,16 @@
     "name": "Scooter",
     "group": "Hero",
     "format": "AMRAP",
-    "minutes": 30,
-    "scheme": "AMRAP 30 min",
+    "minutes": 35,
+    "scheme": "Partner AMRAP 30 min + 5 min 1RM deadlift",
     "moves": [
-      "On a 35-minute clock with a partner, complete as many rounds and reps as possible in",
-      "30 minutes of:",
       "30 double-unders",
       "15 pull-ups",
       "15 push-ups",
-      "100-meter sprint",
-      "Then, 5 minutes to find a 1-rep- max partner deadlift",
-      "For the AMRAP, have one partner work while the other rests, switching after a full round is completed. If you\u2019re performing without a partner, rest 60 seconds between each round, and find a regular 1-rep- max deadlift."
+      "100-meter sprint"
     ],
     "bodyweight": false,
-    "scale": "Scale loads and volume to capacity; reduce rounds/reps as needed"
+    "scale": "One partner works while other rests; solo: rest 60s between rounds; scale DU/pull-ups"
   },
   {
     "name": "Matt 16",
@@ -2620,8 +2607,6 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "1 deadlift (405/275 lb)",
       "10 toes-to-bars",
       "15 bar-facing burpees"
@@ -2636,8 +2621,6 @@
     "minutes": 20,
     "scheme": "AMRAP 20 min",
     "moves": [
-      "Complete as many rounds and reps as possible in",
-      "20 minutes of:",
       "5 pull-ups",
       "10 push-ups",
       "15 squats",
@@ -2666,22 +2649,6 @@
     ],
     "bodyweight": false,
     "scale": "Men: 30-lb medicine ball to a; Women: 20-lb medicine ball to a"
-  },
-  {
-    "name": "Manuel",
-    "group": "Hero",
-    "format": "For time",
-    "minutes": 40,
-    "scheme": "For time",
-    "moves": [
-      "5 rounds of:",
-      "3 minutes of rope climbs",
-      "2 minutes of squats",
-      "2 minutes of push-ups",
-      "3 minutes to run 400 meters"
-    ],
-    "bodyweight": true,
-    "scale": "Wear 20/14 lb vest or body armor if available"
   },
   {
     "name": "Fight Gone Bad",
