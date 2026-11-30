@@ -256,8 +256,8 @@ for (const [part, n] of [
   }
   const doable = names.filter(canDo).length;
   console.log(`   gym filter: ${doable} of ${names.length} doable`);
-  assert(names.length >= 220, "9: at least 220 filterable exercises");
-  assert(doable > 0 && doable < names.length, "9: gym filter reduces pool");
+  assert(names.length === 222, "9: 222 filterable exercises");
+  assert(doable === 93, "9: 93 of 222 exercises available with sample gym");
 }
 
 // 10. Empty gym = no filter

@@ -1,5 +1,7 @@
-import equipmentRaw from "./equipment-raw.json";
-/** Appendix C — exercise → equipment slots. */
+/**
+ * Gym equipment inventory (§11.1) and exercise requirements (Appendix C).
+ * Exercises with no entry need only floor space.
+ */
 export type EquipmentId = string;
 
 export const EQUIPMENT_GROUPS: {
@@ -204,7 +206,1345 @@ export function equipmentLabel(id: string): string {
 }
 
 /** name → requirement slots; each slot is met by any listed id. */
-export const EXERCISE_EQUIPMENT: Record<string, string[][]> = equipmentRaw as Record<string, string[][]>;
+export const EXERCISE_EQUIPMENT: Record<string, string[][]> = {
+  "Back Extension": [
+    [
+      "backext"
+    ]
+  ],
+  "Band External Shoulder Rotation": [
+    [
+      "bands"
+    ]
+  ],
+  "Band Internal Shoulder Rotation": [
+    [
+      "bands"
+    ]
+  ],
+  "Band Pull-Apart": [
+    [
+      "bands"
+    ]
+  ],
+  "Banded Side Kicks": [
+    [
+      "bands"
+    ]
+  ],
+  "Bar Dip": [
+    [
+      "dipbars"
+    ]
+  ],
+  "Bar Hang": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Barbell Curl": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Front Raise": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Hack Squat": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Lunge": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Barbell Lying Triceps Extension": [
+    [
+      "barbell"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Barbell Preacher Curl": [
+    [
+      "barbell"
+    ],
+    [
+      "preacher"
+    ]
+  ],
+  "Barbell Rear Delt Row": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Row": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Shrug": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Squats": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Barbell Standing Triceps Extension": [
+    [
+      "barbell"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Barbell Upright Row": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Walking Lunge": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "walk"
+    ]
+  ],
+  "Barbell Wrist Curl Behind the Back": [
+    [
+      "barbell"
+    ]
+  ],
+  "Barbell Wrist Curl": [
+    [
+      "barbell"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Barbell Wrist Extension": [
+    [
+      "barbell"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Behind the Neck Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Belt Squat": [
+    [
+      "beltsquat"
+    ]
+  ],
+  "Bench Dip": [
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Block Snatch": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Bodyweight Curl": [
+    [
+      "pullupbar",
+      "rings"
+    ]
+  ],
+  "Box Squat": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "box",
+      "bench"
+    ]
+  ],
+  "Bulgarian Split Squat": [
+    [
+      "bench",
+      "box"
+    ]
+  ],
+  "Cable Chest Press": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Close Grip Seated Row": [
+    [
+      "latpull",
+      "cable"
+    ]
+  ],
+  "Cable Crunch": [
+    [
+      "cable",
+      "latpull"
+    ]
+  ],
+  "Cable Curl With Bar": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Curl With Rope": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Lateral Raise": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Pull Through": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Rear Delt Row": [
+    [
+      "cable"
+    ]
+  ],
+  "Cable Wide Grip Seated Row": [
+    [
+      "latpull",
+      "cable"
+    ]
+  ],
+  "Chair Squat": [
+    [
+      "bench",
+      "box"
+    ]
+  ],
+  "Chin-Up": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Clean and Jerk": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Clean": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ]
+  ],
+  "Close-Grip Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Close-Grip Feet-Up Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Concentration Curl": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Decline Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Deficit Deadlift": [
+    [
+      "barbell"
+    ],
+    [
+      "platform",
+      "box"
+    ]
+  ],
+  "Donkey Calf Raise": [
+    [
+      "box"
+    ]
+  ],
+  "Dumbbell Chest Fly": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Dumbbell Chest Press": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Dumbbell Curl": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Deadlift": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Decline Chest Press": [
+    [
+      "dumbbells"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Dumbbell Floor Press": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Frog Pumps": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Front Raise": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Horizontal External Shoulder Rotation": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Horizontal Internal Shoulder Rotation": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Lateral Raise": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Lunge": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Lying Triceps Extension": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Dumbbell Preacher Curl": [
+    [
+      "dumbbells"
+    ],
+    [
+      "preacher",
+      "incline"
+    ]
+  ],
+  "Dumbbell Pullover": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Dumbbell Rear Delt Row": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Romanian Deadlift": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Row": [
+    [
+      "dumbbells"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Dumbbell Shoulder Press": [
+    [
+      "dumbbells"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Dumbbell Shrug": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Squat": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Standing Triceps Extension": [
+    [
+      "dumbbells"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Dumbbell Wrist Curl": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Dumbbell Wrist Extension": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Eccentric Heel Drop": [
+    [
+      "box"
+    ]
+  ],
+  "Face Pull": [
+    [
+      "cable",
+      "bands"
+    ]
+  ],
+  "Farmers Walk": [
+    [
+      "dumbbells",
+      "kettlebell",
+      "trapbar"
+    ],
+    [
+      "walk"
+    ]
+  ],
+  "Fat Bar Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Feet-Up Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Floor Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Front Hold": [
+    [
+      "plates",
+      "dumbbells"
+    ]
+  ],
+  "Front Squat": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Goblet Squat": [
+    [
+      "dumbbells",
+      "kettlebell"
+    ]
+  ],
+  "Good Morning": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Gripper": [
+    [
+      "gripper"
+    ]
+  ],
+  "Hack Squat Machine": [
+    [
+      "legpress"
+    ]
+  ],
+  "Hammer Curl": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Hang Clean": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ]
+  ],
+  "Hang Power Clean": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ]
+  ],
+  "Hang Power Snatch": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Hang Snatch": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Hanging Knee Raise": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Hanging Leg Raise": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Hanging Sit-Up": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "High to Low Wood Chop with Band": [
+    [
+      "bands",
+      "cable"
+    ]
+  ],
+  "Hip Abduction Against Band": [
+    [
+      "bands"
+    ]
+  ],
+  "Hip Abduction Machine": [
+    [
+      "hipmachine"
+    ]
+  ],
+  "Hip Adduction Machine": [
+    [
+      "hipmachine"
+    ]
+  ],
+  "Hip Thrust Machine": [
+    [
+      "glutemachine"
+    ]
+  ],
+  "Hip Thrust With Band Around Knees": [
+    [
+      "bands"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Hip Thrust": [
+    [
+      "barbell"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Horizontal Wood Chop with Band": [
+    [
+      "bands",
+      "cable"
+    ]
+  ],
+  "Incline Bench Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Incline Dumbbell Curl": [
+    [
+      "dumbbells"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Incline Dumbbell Press": [
+    [
+      "dumbbells"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Incline Push-Up": [
+    [
+      "bench",
+      "box"
+    ]
+  ],
+  "Inverted Row with Underhand Grip": [
+    [
+      "rack",
+      "smith",
+      "rings"
+    ]
+  ],
+  "Inverted Row": [
+    [
+      "rack",
+      "smith",
+      "rings"
+    ]
+  ],
+  "Jump Rope": [
+    [
+      "jumprope"
+    ]
+  ],
+  "Kettlebell Swing": [
+    [
+      "kettlebell",
+      "dumbbells"
+    ]
+  ],
+  "Kneeling Ab Wheel Roll-Out": [
+    [
+      "abwheel"
+    ]
+  ],
+  "Kneeling Incline Push-Up": [
+    [
+      "bench",
+      "box"
+    ]
+  ],
+  "Landmine Hack Squat": [
+    [
+      "landmine"
+    ],
+    [
+      "barbell"
+    ]
+  ],
+  "Landmine Squat": [
+    [
+      "landmine"
+    ],
+    [
+      "barbell"
+    ]
+  ],
+  "Lat Pulldown With Pronated Grip": [
+    [
+      "latpull",
+      "cable"
+    ]
+  ],
+  "Lat Pulldown With Supinated Grip": [
+    [
+      "latpull",
+      "cable"
+    ]
+  ],
+  "Lateral Walk With Band": [
+    [
+      "bands"
+    ]
+  ],
+  "Leg Extension": [
+    [
+      "legcurl"
+    ]
+  ],
+  "Leg Press": [
+    [
+      "legpress"
+    ]
+  ],
+  "Lying Dumbbell External Shoulder Rotation": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Lying Dumbbell Internal Shoulder Rotation": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Lying Leg Curl": [
+    [
+      "legcurl"
+    ]
+  ],
+  "Machine Bicep Curl": [
+    [
+      "curlmachine"
+    ]
+  ],
+  "Machine Chest Fly": [
+    [
+      "chestmachine"
+    ]
+  ],
+  "Machine Chest Press": [
+    [
+      "chestmachine"
+    ]
+  ],
+  "Machine Crunch": [
+    [
+      "abmachine"
+    ]
+  ],
+  "Machine Glute Kickbacks": [
+    [
+      "glutemachine"
+    ]
+  ],
+  "Machine Lateral Raise": [
+    [
+      "shouldermachine"
+    ]
+  ],
+  "Machine Shoulder Press": [
+    [
+      "shouldermachine"
+    ]
+  ],
+  "Monkey Row": [
+    [
+      "barbell"
+    ]
+  ],
+  "One-Handed Bar Hang": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "One-Handed Cable Row": [
+    [
+      "cable"
+    ]
+  ],
+  "One-Handed Lat Pulldown": [
+    [
+      "latpull",
+      "cable"
+    ]
+  ],
+  "One-Legged Hip Thrust": [
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Overhead Cable Triceps Extension": [
+    [
+      "cable"
+    ]
+  ],
+  "Overhead Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Pause Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Pause Squat": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Pec Deck": [
+    [
+      "chestmachine"
+    ]
+  ],
+  "Pendlay Row": [
+    [
+      "barbell"
+    ]
+  ],
+  "Plate Front Raise": [
+    [
+      "plates",
+      "barbell"
+    ]
+  ],
+  "Plate Pinch": [
+    [
+      "plates",
+      "barbell"
+    ]
+  ],
+  "Plate Wrist Curl": [
+    [
+      "plates",
+      "barbell"
+    ]
+  ],
+  "Power Clean": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ]
+  ],
+  "Power Jerk": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Power Snatch": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Pull-Up": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Push Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Push-Ups With Feet in Rings": [
+    [
+      "rings"
+    ]
+  ],
+  "Rack Pull": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Resistance Band Chest Fly": [
+    [
+      "bands"
+    ]
+  ],
+  "Reverse Cable Flyes": [
+    [
+      "cable"
+    ]
+  ],
+  "Reverse Dumbbell Flyes": [
+    [
+      "dumbbells"
+    ]
+  ],
+  "Reverse Machine Fly": [
+    [
+      "chestmachine"
+    ]
+  ],
+  "Romanian Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Safety Bar Squat": [
+    [
+      "safetybar"
+    ],
+    [
+      "rack"
+    ]
+  ],
+  "Seal Row": [
+    [
+      "barbell",
+      "dumbbells"
+    ],
+    [
+      "incline",
+      "bench"
+    ]
+  ],
+  "Seated Barbell Overhead Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "bench",
+      "incline"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Seated Calf Raise": [
+    [
+      "calfmachine"
+    ]
+  ],
+  "Seated Dumbbell Shoulder Press": [
+    [
+      "dumbbells"
+    ],
+    [
+      "incline"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Seated Leg Curl": [
+    [
+      "legcurl"
+    ]
+  ],
+  "Seated Machine Row": [
+    [
+      "rowmachine",
+      "latpull"
+    ]
+  ],
+  "Seated Smith Machine Shoulder Press": [
+    [
+      "smith"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Single Leg Romanian Deadlift": [
+    [
+      "dumbbells",
+      "kettlebell"
+    ]
+  ],
+  "Smith Machine Bench Press": [
+    [
+      "smith"
+    ],
+    [
+      "bench",
+      "incline"
+    ]
+  ],
+  "Smith Machine Incline Bench Press": [
+    [
+      "smith"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Smith Machine Squat": [
+    [
+      "smith"
+    ]
+  ],
+  "Snatch Grip Behind the Neck Press": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Snatch Grip Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Snatch": [
+    [
+      "barbell"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Spider Curl": [
+    [
+      "dumbbells",
+      "barbell"
+    ],
+    [
+      "incline"
+    ]
+  ],
+  "Split Jerk": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Squat Jerk": [
+    [
+      "barbell"
+    ],
+    [
+      "rack"
+    ],
+    [
+      "platform"
+    ],
+    [
+      "overhead"
+    ]
+  ],
+  "Standing Cable Chest Fly": [
+    [
+      "cable"
+    ]
+  ],
+  "Standing Calf Raise": [
+    [
+      "calfmachine",
+      "smith",
+      "box"
+    ]
+  ],
+  "Standing Glute Kickback in Machine": [
+    [
+      "glutemachine"
+    ]
+  ],
+  "Standing Resistance Band Chest Fly": [
+    [
+      "bands"
+    ]
+  ],
+  "Stationary Bike": [
+    [
+      "bike"
+    ]
+  ],
+  "Step Up": [
+    [
+      "box",
+      "bench"
+    ]
+  ],
+  "Stiff-Legged Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "Straight Arm Lat Pulldown": [
+    [
+      "cable",
+      "latpull"
+    ]
+  ],
+  "Sumo Deadlift": [
+    [
+      "barbell"
+    ]
+  ],
+  "T-Bar Row": [
+    [
+      "landmine"
+    ]
+  ],
+  "Towel Pull-Up": [
+    [
+      "pullupbar"
+    ]
+  ],
+  "Trap Bar Deadlift With High Handles": [
+    [
+      "trapbar"
+    ]
+  ],
+  "Trap Bar Deadlift With Low Handles": [
+    [
+      "trapbar"
+    ]
+  ],
+  "Treadmill": [
+    [
+      "treadmill"
+    ]
+  ],
+  "Tricep Bodyweight Extension": [
+    [
+      "rack",
+      "smith",
+      "bench"
+    ]
+  ],
+  "Tricep Pushdown With Bar": [
+    [
+      "cable",
+      "latpull"
+    ]
+  ],
+  "Tricep Pushdown With Rope": [
+    [
+      "cable",
+      "latpull"
+    ]
+  ],
+
+  // Catalog exercises not listed in Appendix C (inferred for gym filtering).
+  "Assisted Dip": [["dipbars"]],
+  "Band-Assisted Bench Press": [["barbell"], ["rack"], ["bench", "incline"]],
+  "Bench Press Against Band": [
+    ["barbell"],
+    ["rack"],
+    ["bench", "incline"],
+    ["bands"],
+  ],
+  "Board Press": [["barbell"], ["rack"], ["bench", "incline"]],
+  "Kettlebell Floor Press": [["kettlebell"]],
+  "Assisted Chin-Up": [["latpull"]],
+  "Assisted Pull-Up": [["latpull"]],
+  "Chest-Supported Dumbbell Row": [["dumbbells"], ["bench", "incline"]],
+  "Close-Grip Lat Pulldown": [["latpull", "cable"]],
+  "Kettlebell Row": [["kettlebell"]],
+  "Kroc Row": [["dumbbells"]],
+  "Lat Pulldown With Neutral Grip": [["latpull", "cable"]],
+  "Machine Lat Pulldown": [["latpull"]],
+  "Pull-Up With a Neutral Grip": [["pullupbar"]],
+  "Renegade Row": [["dumbbells"]],
+  "Smith Machine Deadlift": [["smith"]],
+  "Arnold Press": [["dumbbells"], ["overhead"]],
+  "Banded Face Pull": [["bands"]],
+  "Cable External Shoulder Rotation": [["cable"]],
+  "Cable Front Raise": [["cable"]],
+  "Kettlebell Press": [["kettlebell"], ["overhead"]],
+  "Kettlebell Push Press": [["kettlebell"], ["overhead"]],
+  "Landmine Press": [["landmine"], ["barbell"], ["overhead"]],
+  "One-Arm Landmine Press": [["landmine"], ["barbell"], ["overhead"]],
+  "Resistance Band Lateral Raise": [["bands"]],
+  "Z Press": [["barbell", "dumbbells"], ["overhead"]],
+  "EZ Curl": [["barbell"]],
+  "Machine Overhead Triceps Extension": [["cable"]],
+  "Overhead Cable Triceps Extension (Upper Position)": [["cable"]],
+  "Dumbbell Walking Lunge": [["dumbbells"], ["walk"]],
+  "Leg Curl On Ball": [["legcurl"]],
+  "Nordic Hamstring Eccentric": [["rack"]],
+  "Squat": [["barbell"], ["rack"]],
+  "Vertical Leg Press": [["legpress"]],
+  "Zercher Squat": [["barbell"]],
+  "Kettlebell Front Squat": [["kettlebell"]],
+  "Cable Glute Kickback": [["cable"]],
+  "Reverse Hyperextension": [["backext"]],
+  "Smith Machine Hip Thrust": [["smith"], ["bench", "incline"]],
+  "Barbell Standing Calf Raise": [["barbell"]],
+  "Calf Raise in Leg Press": [["legpress"]],
+  "Pallof Press": [["cable"]],
+  "Wrist Roller": [["plates"]],
+};
 
 export function requirementsFor(name: string): string[][] {
   return EXERCISE_EQUIPMENT[name] ?? [];
@@ -245,17 +1585,20 @@ export function topMissingItems(
 ): { id: string; label: string; unlocks: number }[] {
   const have = new Set(gym);
   const unlockCounts = new Map<string, number>();
+
   for (const name of allExerciseNames) {
     const slots = requirementsFor(name);
     if (slots.length === 0) continue;
     if (canDoExercise(name, gym)) continue;
     const unmet = slots.filter((slot) => !slot.some((id) => have.has(id)));
     if (unmet.length !== 1) continue;
-    for (const id of unmet[0]!) {
+    const slot = unmet[0]!;
+    for (const id of slot) {
       if (have.has(id)) continue;
       unlockCounts.set(id, (unlockCounts.get(id) ?? 0) + 1);
     }
   }
+
   return [...unlockCounts.entries()]
     .map(([id, unlocks]) => ({ id, label: equipmentLabel(id), unlocks }))
     .sort((a, b) => b.unlocks - a.unlocks || a.label.localeCompare(b.label))
