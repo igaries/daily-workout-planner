@@ -1,6 +1,6 @@
 import { differenceInCalendarDays, parseISO } from "date-fns";
-import frontSvg from "../../assets/body/front.svg";
-import backSvg from "../../assets/body/back.svg";
+import frontPhoto from "../../assets/body/front.jpg";
+import backPhoto from "../../assets/body/back.jpg";
 import {
   BACK_AREAS,
   BACK_CENTER,
@@ -94,7 +94,7 @@ export function BodyMap({ selected, lastByPart, onToggle }: Props) {
     <div className="space-y-3">
       <div className="flex justify-center gap-3">
         <Figure
-          src={frontSvg}
+          src={frontPhoto}
           label="Front"
           areas={FRONT_AREAS}
           center={FRONT_CENTER}
@@ -103,7 +103,7 @@ export function BodyMap({ selected, lastByPart, onToggle }: Props) {
           onToggle={onToggle}
         />
         <Figure
-          src={backSvg}
+          src={backPhoto}
           label="Back"
           areas={BACK_AREAS}
           center={BACK_CENTER}
