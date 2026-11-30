@@ -1,13 +1,10 @@
-import { Pause, Play, RotateCcw, Volume2 } from "lucide-react";
-import { SOUND_OPTIONS, type SoundId } from "../../lib/types";
+import { Pause, Play, RotateCcw } from "lucide-react";
 import { cn } from "../../lib/utils";
 import { Button } from "../ui/Button";
 
 type Props = {
   intervalSec: number;
   onInterval: (sec: number) => void;
-  sound: SoundId;
-  onSound: (id: SoundId) => void;
   running: boolean;
   remainingMs: number;
   elapsedMs: number;
@@ -15,7 +12,6 @@ type Props = {
   onStart: () => void;
   onPause: () => void;
   onReset: () => void;
-  onTestBeep: () => void;
 };
 
 function fmt(ms: number): string {
@@ -35,15 +31,12 @@ function fmtElapsed(ms: number): string {
 const PRESETS = [
   { label: "30 s", sec: 30 },
   { label: "1 min", sec: 60 },
-  { label: "90 s", sec: 90 },
-  { label: "2 min", sec: 120 },
-];
+  { label: "1.5 min", sec: 90 },
+] as const;
 
 export function TimerView({
   intervalSec,
   onInterval,
-  sound,
-  onSound,
   running,
   remainingMs,
   elapsedMs,
@@ -51,13 +44,14 @@ export function TimerView({
   onStart,
   onPause,
   onReset,
-  onTestBeep,
 }: Props) {
+  const isPreset = PRESETS.some((p) => p.sec === intervalSec);
+  const custom = !isPreset;
   const progress =
     intervalSec > 0 ? 1 - remainingMs / (intervalSec * 1000) : 0;
   const r = 54;
-  const c = 2 * Math.PI * r;
-  const dash = c * Math.min(1, Math.max(0, progress));
+  const circ = 2 * Math.PI * r;
+  const offset = circ * (1 - Math.min(1, Math.max(0, progress)));
 
   return (
     <div className="space-y-6">
@@ -65,80 +59,66 @@ export function TimerView({
         <h1 className="font-display text-2xl font-bold tracking-tight">
           Interval timer
         </h1>
-        <p className="mt-1 text-sm text-muted-foreground">
-          Beeps on each interval. Keep the screen on for reliable alerts.
-        </p>
       </div>
 
-      <div className="flex flex-col items-center">
-        <div
-          className="relative h-48 w-48"
-          role="timer"
-          aria-live="off"
-          aria-label={`Time to next beep ${fmt(remainingMs)}, round ${round}, elapsed ${fmtElapsed(elapsedMs)}`}
+      <div className="relative mx-auto h-56 w-56">
+        <svg
+          className="-rotate-90"
+          viewBox="0 0 120 120"
+          role="img"
+          aria-label={`Round ${round}, ${fmt(remainingMs)} remaining, ${fmtElapsed(elapsedMs)} elapsed`}
         >
-          <svg className="-rotate-90" viewBox="0 0 120 120" aria-hidden>
-            <circle
-              cx="60"
-              cy="60"
-              r={r}
-              fill="none"
-              stroke="currentColor"
-              className="text-muted"
-              strokeWidth="8"
-            />
-            <circle
-              cx="60"
-              cy="60"
-              r={r}
-              fill="none"
-              stroke="currentColor"
-              className="text-primary transition-[stroke-dasharray] duration-200"
-              strokeWidth="8"
-              strokeLinecap="round"
-              strokeDasharray={`${dash} ${c}`}
-            />
-          </svg>
-          <div className="absolute inset-0 flex flex-col items-center justify-center">
-            <span className="font-display text-4xl font-bold tabular-nums">
-              {fmt(remainingMs)}
-            </span>
-            <span className="text-xs text-muted-foreground">
-              Round {round} · {fmtElapsed(elapsedMs)}
-            </span>
-          </div>
+          <circle
+            cx="60"
+            cy="60"
+            r={r}
+            fill="none"
+            stroke="var(--color-muted)"
+            strokeWidth="8"
+          />
+          <circle
+            cx="60"
+            cy="60"
+            r={r}
+            fill="none"
+            stroke="var(--color-primary)"
+            strokeWidth="8"
+            strokeDasharray={circ}
+            strokeDashoffset={offset}
+            strokeLinecap="round"
+          />
+        </svg>
+        <div className="absolute inset-0 flex flex-col items-center justify-center">
+          <p className="font-display text-4xl font-bold tabular-nums">
+            {fmt(remainingMs)}
+          </p>
+          <p className="text-sm text-muted-foreground">
+            Round {round} · {fmtElapsed(elapsedMs)}
+          </p>
         </div>
+      </div>
 
-        <div className="mt-4 flex gap-2">
-          <Button
-            className="min-w-28"
-            onClick={() => (running ? onPause() : void onStart())}
-          >
-            {running ? (
-              <>
-                <Pause className="h-4 w-4" aria-hidden /> Pause
-              </>
-            ) : (
-              <>
-                <Play className="h-4 w-4" aria-hidden /> Start
-              </>
-            )}
-          </Button>
-          <Button variant="outline" onClick={onReset} aria-label="Reset timer">
-            <RotateCcw className="h-4 w-4" />
-          </Button>
-          <Button variant="outline" onClick={onTestBeep}>
-            <Volume2 className="h-4 w-4" aria-hidden />
-            Test
-          </Button>
-        </div>
+      <div className="flex gap-2">
+        <Button className="h-12 flex-1" onClick={running ? onPause : onStart}>
+          {running ? (
+            <>
+              <Pause className="h-4 w-4" /> Pause
+            </>
+          ) : (
+            <>
+              <Play className="h-4 w-4" /> Start
+            </>
+          )}
+        </Button>
+        <Button variant="secondary" className="h-12" onClick={onReset}>
+          <RotateCcw className="h-4 w-4" />
+          Reset
+        </Button>
       </div>
 
       <div>
-        <p className="mb-2 text-sm font-medium" id="preset-label">
-          Interval presets
-        </p>
-        <div className="grid grid-cols-4 gap-2" role="group" aria-labelledby="preset-label">
+        <p className="mb-2 text-sm font-medium">Interval</p>
+        <div className="flex flex-wrap gap-2">
           {PRESETS.map((p) => (
             <button
               key={p.sec}
@@ -146,107 +126,90 @@ export function TimerView({
               aria-pressed={intervalSec === p.sec}
               onClick={() => onInterval(p.sec)}
               className={cn(
-                "min-h-11 rounded-[var(--radius)] border text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                "min-h-11 flex-1 rounded-[var(--radius)] border text-sm font-semibold",
                 intervalSec === p.sec
                   ? "border-primary bg-primary text-primary-foreground"
-                  : "border-border bg-card hover:bg-muted/60",
+                  : "border-border bg-card",
               )}
             >
               {p.label}
             </button>
           ))}
+          <button
+            type="button"
+            aria-pressed={custom}
+            onClick={() => {
+              if (!custom) onInterval(Math.max(5, intervalSec));
+            }}
+            className={cn(
+              "min-h-11 flex-1 rounded-[var(--radius)] border text-sm font-semibold",
+              custom
+                ? "border-primary bg-primary text-primary-foreground"
+                : "border-border bg-card",
+            )}
+          >
+            Custom
+          </button>
         </div>
-      </div>
-
-      <div>
-        <p className="mb-2 text-sm font-medium">Custom interval</p>
-        <div className="flex items-center justify-center gap-4">
-          <div className="flex flex-col items-center gap-1">
-            <span className="text-xs text-muted-foreground">Minutes</span>
-            <div className="flex items-center gap-2">
-              <Button
-                variant="outline"
-                className="min-w-11 px-0"
-                aria-label="Decrease minutes"
-                onClick={() => onInterval(Math.max(5, intervalSec - 60))}
-              >
-                −
-              </Button>
-              <span className="min-w-8 text-center font-semibold tabular-nums">
-                {Math.floor(intervalSec / 60)}
-              </span>
-              <Button
-                variant="outline"
-                className="min-w-11 px-0"
-                aria-label="Increase minutes"
-                onClick={() => onInterval(Math.min(3600, intervalSec + 60))}
-              >
-                +
-              </Button>
+        {custom ? (
+          <div className="mt-3 space-y-3 rounded-[var(--radius)] border border-border p-3">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-sm">Minutes</span>
+              <div className="flex items-center rounded-[var(--radius)] border">
+                <button
+                  type="button"
+                  className="min-h-11 min-w-11"
+                  aria-label="Decrease minutes"
+                  onClick={() =>
+                    onInterval(Math.max(5, intervalSec - 60))
+                  }
+                >
+                  −
+                </button>
+                <span className="px-2 tabular-nums">
+                  {Math.floor(intervalSec / 60)}
+                </span>
+                <button
+                  type="button"
+                  className="min-h-11 min-w-11"
+                  aria-label="Increase minutes"
+                  onClick={() =>
+                    onInterval(Math.min(3600, intervalSec + 60))
+                  }
+                >
+                  +
+                </button>
+              </div>
+            </div>
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-sm">Seconds</span>
+              <div className="flex items-center rounded-[var(--radius)] border">
+                <button
+                  type="button"
+                  className="min-h-11 min-w-11"
+                  aria-label="Decrease seconds"
+                  onClick={() =>
+                    onInterval(Math.max(5, intervalSec - 5))
+                  }
+                >
+                  −
+                </button>
+                <span className="px-2 tabular-nums">{intervalSec % 60}</span>
+                <button
+                  type="button"
+                  className="min-h-11 min-w-11"
+                  aria-label="Increase seconds"
+                  onClick={() =>
+                    onInterval(Math.min(3600, intervalSec + 5))
+                  }
+                >
+                  +
+                </button>
+              </div>
             </div>
           </div>
-          <div className="flex flex-col items-center gap-1">
-            <span className="text-xs text-muted-foreground">Seconds</span>
-            <div className="flex items-center gap-2">
-              <Button
-                variant="outline"
-                className="min-w-11 px-0"
-                aria-label="Decrease seconds"
-                onClick={() => onInterval(Math.max(5, intervalSec - 5))}
-              >
-                −
-              </Button>
-              <span className="min-w-8 text-center font-semibold tabular-nums">
-                {intervalSec % 60}
-              </span>
-              <Button
-                variant="outline"
-                className="min-w-11 px-0"
-                aria-label="Increase seconds"
-                onClick={() => onInterval(Math.min(3600, intervalSec + 5))}
-              >
-                +
-              </Button>
-            </div>
-          </div>
-        </div>
-        <p className="mt-2 text-center text-xs text-muted-foreground">
-          {intervalSec}s total · changing the interval stops and resets the timer
-        </p>
+        ) : null}
       </div>
-
-      <div>
-        <p className="mb-2 text-sm font-medium" id="sound-label">
-          Beep sound
-        </p>
-        <div
-          className="grid grid-cols-2 gap-2"
-          role="group"
-          aria-labelledby="sound-label"
-        >
-          {SOUND_OPTIONS.map((s) => (
-            <button
-              key={s.id}
-              type="button"
-              aria-pressed={sound === s.id}
-              onClick={() => onSound(s.id)}
-              className={cn(
-                "min-h-11 rounded-[var(--radius)] border px-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-                sound === s.id
-                  ? "border-primary bg-primary/15 text-foreground"
-                  : "border-border bg-card hover:bg-muted/60",
-              )}
-            >
-              {s.label}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <ul className="space-y-1 text-xs text-muted-foreground">
-        <li>iPhone silent mode mutes the sound.</li>
-        <li>The phone may pause the timer when the screen locks.</li>
-      </ul>
     </div>
   );
 }
@@ -259,18 +222,13 @@ export function CompactTimerBar({
   onPause: () => void;
 }) {
   return (
-    <div className="mx-auto flex max-w-lg items-center justify-between gap-3 border-b border-border/50 px-4 py-2">
-      <p className="text-sm font-semibold tabular-nums">
-        Timer · {fmt(remainingMs)}
-      </p>
-      <Button
-        variant="outline"
-        className="min-h-9 h-9"
-        onClick={onPause}
-        aria-label="Pause timer"
-      >
-        <Pause className="h-4 w-4" />
-      </Button>
-    </div>
+    <button
+      type="button"
+      onClick={onPause}
+      className="mx-auto flex w-full max-w-lg items-center justify-between px-4 py-2 text-sm font-semibold"
+    >
+      <span>Timer · {fmt(remainingMs)}</span>
+      <span className="text-muted-foreground">Pause</span>
+    </button>
   );
 }

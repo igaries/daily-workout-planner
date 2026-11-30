@@ -1,13 +1,13 @@
 # Daily Workout Planner
 
-Single-user, mobile-first workout planner: pick a body part, get a randomized routine, log sets (with weights where needed), run an interval timer, and sync history via Excel.
+Single-user, mobile-first workout planner (v2.0): pick one or two body parts on a recovery-shaded body map, get a randomized routine filtered by gym equipment, log sets with rest/hold/voice countdowns, run an interval timer or CrossFit WOD, review progress with Coach notes, and sync history via Excel/CSV (SharePoint when a connector is injected).
 
 ## Stack
 
-- React 19 + TypeScript
-- Vite
+- React 19 + TypeScript (strict)
+- Vite (static SPA)
 - Tailwind CSS 4
-- date-fns, lucide-react, sonner, SheetJS (xlsx)
+- TanStack Query, date-fns 4, lucide-react, sonner, SheetJS (xlsx)
 
 ## Scripts
 
@@ -16,6 +16,15 @@ npm install
 npm run dev
 npm run build
 npm run preview
+node scripts/acceptance.mjs
 ```
 
-Data lives in `localStorage` under `daily-workout-planner-v2`.
+## Data
+
+- Local cache: `localStorage` key `daily-workout-planner-v2`
+- Gym photos: IndexedDB (device only)
+- SharePoint: optional — inject `window.__DWP_SHAREPOINT__` with list CRUD helpers (see `src/lib/sharepoint.ts`). Without it the app runs in offline mode.
+
+## Spec
+
+Implements Technical Specification v2.0 (November 29, 2026): Recovery stretches, dual body-part selection, holds, rest voice countdown, WODs, My gym equipment filter, Coach notes, Progress dashboard, Settings themes, Excel/CSV with reps/minutes/score.
